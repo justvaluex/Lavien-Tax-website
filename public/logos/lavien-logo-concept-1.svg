@@ -1,0 +1,15 @@
+<svg width="400" height="120" viewBox="0 0 400 120" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="400" height="120" fill="#FFFFFF"/>
+  
+  <!-- Sharp Modern V Logo -->
+  <path d="M 60 80 L 85 40 L 110 80 Z" fill="#2E7D32"/>
+  <path d="M 72 70 L 90 55 L 108 70 Z" fill="#C9A962"/>
+  
+  <!-- Text "LaVien" -->
+  <text x="130" y="75" font-family="Montserrat, sans-serif" font-size="48" font-weight="700" fill="#1A3A52">LaVien</text>
+  
+  <!-- Subtitle Box -->
+  <rect x="130" y="85" width="250" height="35" rx="5" fill="#2E7D32"/>
+  <text x="130" y="110" font-family="Open Sans, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Tax & Accounting Services</text>
+</svg>

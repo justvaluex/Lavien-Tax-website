@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-heading: var(--font-heading);
+  --font-body: var(--font-body);
+}
+
+body {
+  font-family: var(--font-body), sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading), sans-serif;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom utility classes */
+.btn-primary {
+  @apply bg-primary-navy text-white px-8 py-3 rounded-lg font-semibold hover:bg-primary-green transition-colors duration-300 shadow-lg hover:shadow-xl;
+}
+
+.btn-secondary {
+  @apply bg-primary-gold text-primary-navy px-8 py-3 rounded-lg font-semibold hover:bg-primary-navy hover:text-white transition-colors duration-300 shadow-lg hover:shadow-xl;
+}
+
+.trust-badge {
+  @apply flex items-center space-x-2 text-sm text-gray-600;
+}
+
+.trust-badge svg {
+  @apply w-5 h-5 text-primary-green;
+}
+
+/* Tax season banner */
+.tax-banner {
+  @apply bg-primary-navy text-white py-3 text-center text-sm font-medium;
+}
+
+/* Service card */
+.service-card {
+  @apply bg-neutral-light rounded-lg p-6 hover:shadow-lg transition-shadow duration-300 border border-gray-200;
+}
+
+/* Testimonial card */
+.testimonial-card {
+  @apply bg-white rounded-lg p-6 shadow-md border border-gray-100;
+}
+
+/* FAQ item */
+.faq-item {
+  @apply border-b border-gray-200 py-4 last:border-0;
+}
+
+.faq-question {
+  @apply font-semibold text-primary-navy cursor-pointer flex justify-between items-center;
+}
+
+.faq-answer {
+  @apply mt-2 text-gray-600;
+}

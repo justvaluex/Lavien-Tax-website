@@ -1,0 +1,15 @@
+<svg width="400" height="120" viewBox="0 0 400 120" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="400" height="120" fill="#FFFFFF"/>
+  
+  <!-- Minimalist V Logo - Ultra Modern -->
+  <path d="M 65 85 L 95 35 L 125 85 Z" fill="#1A3A52"/>
+  <path d="M 75 75 L 95 55 L 115 75 Z" fill="#C9A962"/>
+  
+  <!-- Text "LaVien" -->
+  <text x="145" y="75" font-family="Montserrat, sans-serif" font-size="48" font-weight="700" fill="#1A3A52">LaVien</text>
+  
+  <!-- Subtitle Box -->
+  <rect x="145" y="85" width="230" height="35" rx="5" fill="#2E7D32"/>
+  <text x="145" y="110" font-family="Open Sans, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Tax & Accounting Services</text>
+</svg>
